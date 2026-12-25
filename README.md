@@ -8,6 +8,14 @@
 - 🤖 Exploring **ML & DL with Python** · Building **open-source, cross-platform software**.
 - 🚀 **[Explore my projects](https://github.com/tarek-dev-coder?tab=repositories)**
 
+## 🚀 Featured Project
+
+### 🏥 [Medical Patient Monitor](https://github.com/tarek-dev-coder/medical-patient-monitor)
+
+A medical patient-monitoring web app combining **RDF/OWL ontology**, **TTL data**, and **NEWS2 scoring**.
+
+`JavaScript` · `RDF` · `OWL` · `Knowledge Graphs`
+
 ## 🤝 Featured Contributions
 
 ### 🔐 [Phantrix VPN](https://github.com/LaymonGames/phantrix-vpn)

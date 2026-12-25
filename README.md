@@ -10,13 +10,10 @@
 
 ## 🤝 Featured Contributions
 
-<div align="center">
-  <a href="https://github.com/LaymonGames/phantrix-vpn">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LaymonGames&repo=phantrix-vpn&theme=transparent&hide_border=true" alt="LaymonGames/phantrix-vpn repository card" />
-  </a>
-  <p><strong>Contributor to <a href="https://github.com/LaymonGames/phantrix-vpn">LaymonGames/phantrix-vpn</a></strong><br />
-  Free, open-source Flutter client for OpenVPN using VPN Gate public relays. Includes Windows-only kill switch and per-app split tunnelling.</p>
-</div>
+**[Phantrix VPN](https://github.com/LaymonGames/phantrix-vpn)**  
+<sub>Contributor · Flutter · Dart · OpenVPN</sub>
+
+A free, open-source Flutter client for OpenVPN using VPN Gate public relays.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" /></div>
 

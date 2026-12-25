@@ -5,7 +5,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science student focused on **Artificial Intelligence**.
-- 🤖 Interested in **AI/ML, software engineering, and Linux** · Learning **Java & Advanced C**.
+- 🤖 Interested in **AI/ML, software engineering, and Linux** · Working with **Python, machine learning, and AI-assisted development**.
 - 🚀 **[Explore my projects](https://github.com/tarek-dev-coder?tab=repositories)**
 
 ## 🤝 Featured Contributions

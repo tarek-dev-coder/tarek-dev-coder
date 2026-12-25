@@ -2,11 +2,15 @@
 <div align="center"><img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+tarek-dev-coder!+😎" alt="Hi there! I'm tarek-dev-coder!" /></div>
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
 
-## ℹ About Me
+## 👨‍💻 About Me
 
-- 📚 Currently learning **Java & Advanced C**
-- 💬 Ask me about **OS Tips & Tricks**
-- 👨‍💻 Explore **[My Projects](https://github.com/tarek-dev-coder?tab=repositories)**
+- 🎓 Computer Science Engineering student specializing in **Artificial Intelligence**.
+- 🤖 Interested in **AI/ML, intelligent systems, and software engineering**.
+- 📚 Currently strengthening my skills in **Java and Advanced C**.
+- 🐧 **Linux enthusiast** — Fedora, operating systems, customization, and troubleshooting.
+- 🛠️ I enjoy building practical projects and understanding how things work under the hood.
+- 💬 Always happy to discuss **AI, programming, Linux, and operating systems**.
+- 🚀 Explore **[My Projects](https://github.com/tarek-dev-coder?tab=repositories)**.
 
 ## 🤝 Featured Contributions
 

@@ -2,11 +2,30 @@
 <div align="center"><img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+tarek-dev-coder!+😎" alt="Hi there! I'm tarek-dev-coder!" /></div>
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
 
-## 👨‍💻 About Me
-
-- 🎓 Computer Science student focused on **Artificial Intelligence**.
-- 🤖 Exploring **ML & DL with Python** · Building **open-source, cross-platform software**.
-- 🚀 **[Explore my projects](https://github.com/tarek-dev-coder?tab=repositories)**
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <h2>👨‍💻 About Me</h2>
+      <ul>
+        <li>🎓 Computer Science student focused on <strong>Artificial Intelligence</strong>.</li>
+        <li>🤖 Exploring <strong>ML &amp; DL with Python</strong> · Building <strong>open-source, cross-platform software</strong>.</li>
+        <li>🚀 <strong><a href="https://github.com/tarek-dev-coder?tab=repositories">Explore my projects</a></strong></li>
+      </ul>
+    </td>
+    <td width="40%" valign="top">
+      <h2>🌐 Connect With Me</h2>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-343a40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio coming soon" />
+        <br /><br />
+        <a href="https://www.linkedin.com/in/tarek-alliani-6a47b9446"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+        <br /><br />
+        <a href="mailto:tarekalliani@gmail.com"><img src="https://img.shields.io/badge/Gmail-tarekalliani%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Tarek" /></a>
+        <br /><br />
+        <a href="https://ko-fi.com/T6T310VS8E"><img src="https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" /></a>
+      </div>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -58,16 +77,6 @@
 </p>
 
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
-
-## 🌐 Connect With Me
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-343a40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio coming soon" />
-  <a href="https://www.linkedin.com/in/tarek-alliani-6a47b9446"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:tarekalliani@gmail.com"><img src="https://img.shields.io/badge/Gmail-tarekalliani%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Tarek" /></a>
-  <br /><br />
-  <a href="https://ko-fi.com/T6T310VS8E"><img src="https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" /></a>
-</div>
 
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
 

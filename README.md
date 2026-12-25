@@ -5,7 +5,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science student focused on **Artificial Intelligence**.
-- 🤖 Building with **Python, ML & AI tools**.
+- 🤖 Exploring **ML & DL with Python** · Building **open-source, cross-platform software**.
 - 🚀 **[Explore my projects](https://github.com/tarek-dev-coder?tab=repositories)**
 
 ## 🤝 Featured Contributions

@@ -16,15 +16,7 @@
       <h3><a href="https://github.com/LaymonGames/phantrix-vpn">🔐 Phantrix VPN</a></h3>
       <p><strong>Contributor</strong> · Flutter · Dart · OpenVPN · GPL-3.0-only</p>
       <p>A free, open-source Flutter client for OpenVPN that connects to volunteer-run VPN Gate relays. Phantrix does not operate its own VPN servers.</p>
-      <p><strong>Continuous Integration</strong></p>
-      <p>
-        <a href="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/verify.yml"><img src="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification workflow" /></a>
-        <a href="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/windows.yml"><img src="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/windows.yml/badge.svg?branch=main" alt="Windows CI workflow" /></a>
-        <a href="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/linux.yml"><img src="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/linux.yml/badge.svg?branch=main" alt="Linux CI workflow" /></a>
-        <a href="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/android.yml"><img src="https://github.com/LaymonGames/phantrix-vpn/actions/workflows/android.yml/badge.svg?branch=main" alt="Android CI workflow" /></a>
-        <img src="https://img.shields.io/badge/license-GPL--3.0--only-blue.svg" alt="GPL 3.0 only license" />
-      </p>
-      <p><sub>Windows-only features: kill switch and per-application split tunnelling.</sub></p>
+
     </td>
   </tr>
 </table>
@@ -80,7 +72,7 @@
 ## 📊 My Statistics
 
 <div align="center">
-  <a href="https://github.com/tarek-dev-coder"><img width="390" src="https://github-readme-stats.vercel.app/api?username=tarek-dev-coder&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&rank_icon=github&card_width=467&locale=en" alt="GitHub statistics" /></a>
+  <a href="https://github.com/tarek-dev-coder"><img width="390" src="https://github-stats-extended.vercel.app/api?username=tarek-dev-coder&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent&rank_icon=github&card_width=467&locale=en" alt="GitHub statistics" /></a>
   <a href="https://github.com/tarek-dev-coder"><img width="390" src="https://streak-stats.demolab.com?user=tarek-dev-coder&theme=transparent&hide_border=true&card_width=467&card_height=195" alt="GitHub contribution streak" /></a>
 </div>
 

@@ -4,26 +4,17 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering student specializing in **Artificial Intelligence**.
-- 🤖 Interested in **AI/ML, intelligent systems, and software engineering**.
-- 📚 Currently strengthening my skills in **Java and Advanced C**.
-- 🐧 **Linux enthusiast** — Fedora, operating systems, customization, and troubleshooting.
-- 🛠️ I enjoy building practical projects and understanding how things work under the hood.
-- 💬 Always happy to discuss **AI, programming, Linux, and operating systems**.
-- 🚀 Explore **[My Projects](https://github.com/tarek-dev-coder?tab=repositories)**.
+- 🎓 Computer Science student focused on **Artificial Intelligence**.
+- 🤖 Interested in **AI/ML, software engineering, and Linux** · Learning **Java & Advanced C**.
+- 🚀 **[Explore my projects](https://github.com/tarek-dev-coder?tab=repositories)**
 
 ## 🤝 Featured Contributions
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3><a href="https://github.com/LaymonGames/phantrix-vpn">🔐 Phantrix VPN</a></h3>
-      <p><strong>Contributor</strong> · Flutter · Dart · OpenVPN · GPL-3.0-only</p>
-      <p>A free, open-source Flutter client for OpenVPN that connects to volunteer-run VPN Gate relays. Phantrix does not operate its own VPN servers.</p>
+### 🔐 [Phantrix VPN](https://github.com/LaymonGames/phantrix-vpn)
 
-    </td>
-  </tr>
-</table>
+**Contributor** · Flutter · Dart · OpenVPN · GPL-3.0-only
+
+A free, open-source Flutter client for OpenVPN using volunteer-run VPN Gate relays.
 
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
 

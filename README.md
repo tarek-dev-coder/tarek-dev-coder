@@ -78,6 +78,8 @@
   <img src="https://skillicons.dev/icons?i=linux,arduino,blender,figma,obsidian&perline=5&theme=dark" alt="Linux, Arduino, Blender, Figma and Obsidian" />
 </p>
 
+<div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
+
 ## 📊 My Statistics
 
 <div align="center">

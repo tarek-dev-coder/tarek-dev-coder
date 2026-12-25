@@ -8,23 +8,22 @@
 - 🤖 Exploring **ML & DL with Python** · Building **open-source, cross-platform software**.
 - 🚀 **[Explore my projects](https://github.com/tarek-dev-coder?tab=repositories)**
 
-## 🚀 Featured Project
-
-### 🏥 [Medical Patient Monitor](https://github.com/tarek-dev-coder/medical-patient-monitor)
-
-A medical patient-monitoring web app combining **RDF/OWL ontology**, **TTL data**, and **NEWS2 scoring**.
-
-`JavaScript` · `RDF` · `OWL` · `Knowledge Graphs`
-
-## 🤝 Featured Contributions
-
-### 🔐 [Phantrix VPN](https://github.com/LaymonGames/phantrix-vpn)
-
-**Contributor** · Flutter · Dart · OpenVPN · GPL-3.0-only
-
-A free, open-source Flutter client for OpenVPN using volunteer-run VPN Gate relays.
-
-<div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="" /></div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h2>🚀 Featured Project</h2>
+      <h3><a href="https://github.com/tarek-dev-coder/medical-patient-monitor">🏥 Medical Patient Monitor</a></h3>
+      <p>A medical patient-monitoring web app combining <strong>RDF/OWL ontology</strong>, <strong>TTL data</strong>, and <strong>NEWS2 scoring</strong>.</p>
+      <p><code>JavaScript</code> · <code>RDF</code> · <code>OWL</code> · <code>Knowledge Graphs</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h2>🤝 Featured Contributions</h2>
+      <h3><a href="https://github.com/LaymonGames/phantrix-vpn">🔐 Phantrix VPN</a></h3>
+      <p><strong>Contributor</strong> · Flutter · Dart · OpenVPN · GPL-3.0-only</p>
+      <p>A free, open-source Flutter client for OpenVPN using volunteer-run VPN Gate relays.</p>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Languages and Tools
 
